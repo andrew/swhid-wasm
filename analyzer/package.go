@@ -9,7 +9,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/andrew/swhid-go/objects"
+	"github.com/git-pkgs/swhid-go/objects"
 	"github.com/git-pkgs/archives"
 )
 

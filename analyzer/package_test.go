@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/andrew/swhid-go/objects"
+	"github.com/git-pkgs/swhid-go/objects"
 )
 
 const packageOperation = "package"
