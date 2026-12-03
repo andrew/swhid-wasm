@@ -4,7 +4,7 @@ swhid-wasm calculates Software Heritage identifiers for package archives in your
 
 Go compiled to WebAssembly extracts and hashes archives locally. A Go server serves the app and relays registry requests when browser CORS rules block direct access. Preservation checks send only SWHIDs to Software Heritage. The **Archive published package** button submits a public URL for Software Heritage to download; local archive contents are never uploaded.
 
-Hashing uses [swhid-go](https://github.com/andrew/swhid-go), and [git-pkgs/archives](https://github.com/git-pkgs/archives) reads archives with format detection from [git-pkgs/magic](https://github.com/git-pkgs/magic). Package metadata and download URLs come from [git-pkgs/registries](https://github.com/git-pkgs/registries); [git-pkgs/purl](https://github.com/git-pkgs/purl) constructs package identifiers.
+Hashing uses [swhid-go](https://github.com/git-pkgs/swhid-go), and [git-pkgs/archives](https://github.com/git-pkgs/archives) reads archives with format detection from [git-pkgs/magic](https://github.com/git-pkgs/magic). Package metadata and download URLs come from [git-pkgs/registries](https://github.com/git-pkgs/registries); [git-pkgs/purl](https://github.com/git-pkgs/purl) constructs package identifiers.
 
 ## Run
 

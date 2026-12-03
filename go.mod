@@ -3,10 +3,10 @@ module github.com/andrew/swhid-wasm
 go 1.27.3
 
 require (
-	github.com/andrew/swhid-go v0.1.1
 	github.com/git-pkgs/archives v0.11.0
 	github.com/git-pkgs/purl v0.2.1
 	github.com/git-pkgs/registries v0.14.0
+	github.com/git-pkgs/swhid-go v0.1.2-0.20261203140330-6d9a50426c50
 )
 
 require (
