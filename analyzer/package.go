@@ -9,8 +9,8 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/git-pkgs/swhid-go/objects"
 	"github.com/git-pkgs/archives"
+	"github.com/git-pkgs/swhid-go/objects"
 )
 
 const MaxPackageEntries = 20000
