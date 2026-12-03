@@ -1,8 +1,8 @@
 package analyzer
 
 import (
-	"github.com/git-pkgs/swhid-go/objects"
 	"github.com/git-pkgs/archives"
+	"github.com/git-pkgs/swhid-go/objects"
 	"io/fs"
 	"path"
 	"strings"

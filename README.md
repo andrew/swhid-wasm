@@ -8,7 +8,7 @@ Hashing uses [swhid-go](https://github.com/git-pkgs/swhid-go), and [git-pkgs/arc
 
 ## Run
 
-Build and serve the app from the repository root with Go 1.27.1 or later, Bash and Make. Go downloads module dependencies during the first build; npm is not needed.
+Build and serve the app from the repository root with Go 1.27.4 or later, Bash and Make. Go downloads module dependencies during the first build; npm is not needed.
 
 ```sh
 make serve

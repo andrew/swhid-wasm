@@ -1,6 +1,6 @@
-module github.com/andrew/swhid-wasm
+module github.com/git-pkgs/swhid-wasm
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/git-pkgs/archives v0.11.0

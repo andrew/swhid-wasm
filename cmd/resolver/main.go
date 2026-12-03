@@ -5,7 +5,7 @@ package main
 import (
 	"context"
 	"encoding/json"
-	"github.com/andrew/swhid-wasm/resolution"
+	"github.com/git-pkgs/swhid-wasm/resolution"
 	"syscall/js"
 	"time"
 )

@@ -9,7 +9,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/andrew/swhid-wasm/server"
+	"github.com/git-pkgs/swhid-wasm/server"
 )
 
 const (
