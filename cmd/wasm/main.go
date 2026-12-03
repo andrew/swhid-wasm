@@ -3,7 +3,7 @@
 package main
 
 import (
-	"github.com/andrew/swhid-wasm/analyzer"
+	"github.com/git-pkgs/swhid-wasm/analyzer"
 	"unsafe"
 )
 

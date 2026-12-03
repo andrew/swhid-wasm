@@ -1,4 +1,4 @@
-module github.com/andrew/swhid-wasm
+module github.com/git-pkgs/swhid-wasm
 
 go 1.27.3
 

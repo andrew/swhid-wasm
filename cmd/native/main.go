@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/andrew/swhid-wasm/analyzer"
+	"github.com/git-pkgs/swhid-wasm/analyzer"
 	"io"
 	"os"
 )
